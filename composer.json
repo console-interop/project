@@ -1,0 +1,13 @@
+{
+    "name": "console-interop/project",
+    "description": "The console-interop project.",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Paul M. Jones",
+            "email": "pmjones@pmjones.io"
+        }
+    ],
+    "require": {}
+}
